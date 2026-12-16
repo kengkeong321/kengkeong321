@@ -35,11 +35,13 @@ One window for my AI agents, Flutter and Git, to save memory.
 - GitHub Desktop-style commits and history
 - File explorer, editor and auto-updates
 
-<img alt="Made with Claude" src="https://img.shields.io/badge/Made_with_Claude-D97757?style=flat-square&logo=claude&logoColor=white">
-<img alt="Rust" src="https://img.shields.io/badge/Rust-30363D?style=flat-square&logo=rust&logoColor=white">
-<img alt="Tauri 2" src="https://img.shields.io/badge/Tauri_2-30363D?style=flat-square&logo=tauri&logoColor=white">
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-30363D?style=flat-square&logo=javascript&logoColor=white">
-<a href="https://github.com/kengkeong321/my-agent-centre/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/kengkeong321/my-agent-centre?style=flat-square&label=release&color=D97757&labelColor=30363D"></a>
+<p>
+  <img alt="Made with Claude" src="https://img.shields.io/badge/Made_with_Claude-D97757?style=flat-square&logo=claude&logoColor=white">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-30363D?style=flat-square&logo=rust&logoColor=white">
+  <img alt="Tauri 2" src="https://img.shields.io/badge/Tauri_2-30363D?style=flat-square&logo=tauri&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-30363D?style=flat-square&logo=javascript&logoColor=white">
+  <a href="https://github.com/kengkeong321/my-agent-centre/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/kengkeong321/my-agent-centre?style=flat-square&label=release&color=D97757&labelColor=30363D"></a>
+</p>
 
 ## Stack
 
@@ -61,5 +63,5 @@ One window for my AI agents, Flutter and Git, to save memory.
 
 **Tools**&nbsp;
 <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white">
-<img alt="VS Code" src="https://img.shields.io/badge/VS_Code-30363D?style=flat-square&logo=visualstudiocode&logoColor=white">
+<img alt="VS Code" src="https://img.shields.io/badge/VS_Code-30363D?style=flat-square">
 <img alt="Git" src="https://img.shields.io/badge/Git-30363D?style=flat-square&logo=git&logoColor=white">
