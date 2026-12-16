@@ -25,13 +25,20 @@ I build the **Bantu2U** platform: roadside rescue, towing and motor-claim servic
 
 ## Side project
 
-### [my-agent-centre](https://github.com/kengkeong321/my-agent-centre)
+### [Dev Tool](https://github.com/kengkeong321/my-agent-centre)
 
-Watch Claude Code and Codex agents work live as people in a 3D office, then chat with them, approve their actions and edit files from one Windows app.
+One window for my AI agents, Flutter and Git, to save memory.
+
+- Chat, approve and follow every tool call
+- Flutter run with hot reload and logs
+- Mirror a physical Android phone
+- GitHub Desktop-style commits and history
+- File explorer, editor and auto-updates
 
 <a href="https://github.com/kengkeong321/my-agent-centre/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/kengkeong321/my-agent-centre?style=flat-square&label=release&color=d97757"></a>
 <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white">
-<img alt="Tauri" src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white">
+<img alt="Tauri 2" src="https://img.shields.io/badge/Tauri_2-24C8D8?style=flat-square&logo=tauri&logoColor=white">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
 <img alt="Windows" src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white">
 
 ## Stack
