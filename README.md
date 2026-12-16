@@ -25,6 +25,8 @@ I build the **Bantu2U** platform: roadside rescue, towing and motor-claim servic
 
 ## Side project
 
+<a href="https://github.com/kengkeong321/my-agent-centre"><img alt="Dev Tool logo" src="assets/devtool-banner.png" width="480"></a>
+
 ### [Dev Tool](https://github.com/kengkeong321/my-agent-centre)
 
 One window for my AI agents, Flutter and Git, to save memory.
