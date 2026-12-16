@@ -8,6 +8,7 @@
 <p align="center">
   <a href="mailto:kengkeong321@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-kengkeong321%40gmail.com-D97757?style=flat-square&logo=gmail&logoColor=white&labelColor=30363D"></a>
   <img alt="Based in Malaysia" src="https://img.shields.io/badge/Based_in-Malaysia-30363D?style=flat-square&labelColor=30363D">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=kengkeong321&label=Profile+views&color=D97757&style=flat-square">
 </p>
 
 ---
@@ -25,7 +26,7 @@ I build the **Bantu2U** platform: roadside rescue, towing and motor-claim servic
 
 ## Side project
 
-<a href="https://github.com/kengkeong321/my-agent-centre"><img alt="Dev Tool" src="https://github.com/kengkeong321/my-agent-centre/raw/main/src-tauri/icons/128x128@2x.png" width="256"></a>
+<a href="https://github.com/kengkeong321/my-agent-centre"><img alt="Dev Tool" src="https://github.com/kengkeong321/my-agent-centre/raw/main/.github/assets/devtool-logo.png" width="384"></a>
 
 One window for my AI agents, Flutter and Git, to save memory.
 
