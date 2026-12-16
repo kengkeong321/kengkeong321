@@ -8,6 +8,7 @@
 <p align="center">
   <a href="mailto:kengkeong321@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-kengkeong321%40gmail.com-D97757?style=flat-square&logo=gmail&logoColor=white&labelColor=30363D"></a>
   <img alt="Based in Malaysia" src="https://img.shields.io/badge/Based_in-Malaysia-30363D?style=flat-square&labelColor=30363D">
+  <a href="https://docs.github.com/en/get-started/exploring-integrations/github-developer-program"><img alt="GitHub Developer Program Member" src="https://img.shields.io/badge/GitHub_Developer_Program-Member-D97757?style=flat-square&logo=github&logoColor=white&labelColor=30363D"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=kengkeong321&label=Profile+views&color=D97757&style=flat-square">
 </p>
 
